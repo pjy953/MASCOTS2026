@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+.DS_Store
+
+# Data and generated experiment outputs are intentionally not versioned.
+data/
+runs/
+figures/
+tables/
+*.csv
+*.csv.gz
+*.tsv
+*.jsonl
+*.parquet
+*.feather
+*.log
+*.out
+*.err
+
