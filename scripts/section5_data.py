@@ -12,7 +12,6 @@ import pandas as pd
 REPO_ROOT = Path(__file__).resolve().parents[1]
 DATA_ROOT = REPO_ROOT / "data" / "full-range"
 
-MAX_RUNTIME_SEC = 30 * 24 * 60 * 60
 WINDOW_LABELS = ("early", "middle", "late")
 
 REPRESENTATIVE_QUEUE_SCOPE = {
@@ -390,7 +389,6 @@ def _pre_capacity_mask(records: pd.DataFrame) -> pd.Series:
         & _coerce_numeric(records["requested_runtime_sec"]).gt(0)
         & _coerce_numeric(records["actual_runtime_sec"]).gt(0)
         & _coerce_numeric(records["allocation_size"]).gt(0)
-        & _coerce_numeric(records["actual_runtime_sec"]).le(MAX_RUNTIME_SEC)
         & records["submit_time"].notna()
     )
 

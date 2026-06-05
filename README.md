@@ -67,7 +67,6 @@ The Section 5 denominator applies these input-only filters:
 - keep the representative regular queue where queue labels are available;
 - keep successful jobs only;
 - require positive submit time, actual runtime, requested walltime, and allocation size;
-- drop jobs with actual runtime above 30 days;
 - drop jobs whose allocation exceeds the public nominal system capacity.
 
 The final Section 5 transfer input protocol used:
